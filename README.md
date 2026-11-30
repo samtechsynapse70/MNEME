@@ -1,5 +1,6 @@
 ﻿# MNEME — THE INTELLIGENCE OF EXPERIENCE
 
+🚀 **Live Demo:** https://mnemo-indol.vercel.app
 > **Product Category:** Independent Human Experience and Decision Intelligence Platform  
 > **Tagline:** THE INTELLIGENCE OF EXPERIENCE.  
 > **Positioning:** Independent Human Experience and Decision Intelligence Platform.
